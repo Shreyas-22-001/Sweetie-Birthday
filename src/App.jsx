@@ -41,12 +41,12 @@ const LOVE_REASONS = [
 ];
 
 const MEMORIES = [
-  { id: 1, side: "left", date: "The Beginning", emoji: "✨", img: "/img1.jpeg", title: "When you took my shirt", desc: "Est chanag ithu u were asking give me your shirt i wanna take home so i gave my pu shirt 😂, and ur friends said who will give pu one still u were defending shut up he gave me his shirt." },
-  { id: 2, side: "right", date: "Ice Cream Date?", emoji: "🌸", img: "/img2.jpeg", title: "Butterflies & Laughter", desc: "We have went so many places like so many but truffles day ill cherish all the time, it was so perfect spending time with you that dayy ummaahhhhh" },
-  { id: 3, side: "left", date: "Good Dayyyy", emoji: "🗺️", img: "/img3.jpeg", title: "Actual last day of our college", desc: "Previous day i fought so much i almost lost my voice, next day the last exam day , u were with meeee only with meeee, we ate we did the actual talking that day in ur pg road, then again we went for ur polar bear its cute isnt it." },
-  { id: 4, side: "right", date: "The Temple Run", emoji: "☕", img: "/img4.jpeg", title: "Annoying ending", desc: "That day the start was very good and we watched our movie at orion mall and bob heheehe u bought me burgers but after the temple ur drama started so fuuu(ummaahhhhh)" },
-  { id: 5, side: "left", date: "Getting Through It", emoji: "💪", img: "/img5.jpeg", title: "Supercalifragilisticexpialidocious", desc: "No Paragraphs  I LIKEEEE THIS PICTURE aste" },
-  { id: 6, side: "right", date: "Today", emoji: "🎂", img: "/img6.jpeg", title: "Your Special Day", desc: "Every year with you is my favourite yet. Happy Birthday, my love. Here's to forever with you." },
+  { id: 1, side: "left", date: "The Beginning", emoji: "✨", img: import.meta.env.BASE_URL + "img1.jpeg", title: "When you took my shirt", desc: "Est chanag ithu u were asking give me your shirt i wanna take home so i gave my pu shirt 😂, and ur friends said who will give pu one still u were defending shut up he gave me his shirt." },
+  { id: 2, side: "right", date: "Ice Cream Date?", emoji: "🌸", img: import.meta.env.BASE_URL + "img2.jpeg", title: "Butterflies & Laughter", desc: "We have went so many places like so many but truffles day ill cherish all the time, it was so perfect spending time with you that dayy ummaahhhhh" },
+  { id: 3, side: "left", date: "Good Dayyyy", emoji: "🗺️", img: import.meta.env.BASE_URL + "img3.jpeg", title: "Actual last day of our college", desc: "Previous day i fought so much i almost lost my voice, next day the last exam day , u were with meeee only with meeee, we ate we did the actual talking that day in ur pg road, then again we went for ur polar bear its cute isnt it." },
+  { id: 4, side: "right", date: "The Temple Run", emoji: "☕", img: import.meta.env.BASE_URL + "img4.jpeg", title: "Annoying ending", desc: "That day the start was very good and we watched our movie at orion mall and bob heheehe u bought me burgers but after the temple ur drama started so fuuu(ummaahhhhh)" },
+  { id: 5, side: "left", date: "Getting Through It", emoji: "💪", img: import.meta.env.BASE_URL + "img5.jpeg", title: "Supercalifragilisticexpialidocious", desc: "No Paragraphs  I LIKEEEE THIS PICTURE aste" },
+  { id: 6, side: "right", date: "Today", emoji: "🎂", img: import.meta.env.BASE_URL + "img6.jpeg", title: "Your Special Day", desc: "Every year with you is my favourite yet. Happy Birthday, my love. Here's to forever with you." },
 ];
 
 const TRIVIA = [
